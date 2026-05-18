@@ -1,0 +1,5 @@
+@extends('layouts.app')
+
+@section('title', __('messages.welcome'))
+variable:
+{{ __('messages.welcome') }}
